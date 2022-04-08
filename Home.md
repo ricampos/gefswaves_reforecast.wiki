@@ -2,6 +2,8 @@
 
 AWS data storage noaa-nws-gefswaves-reforecast-pds
 
+This is a project in cooperation with the National Weather Service’s Ocean Prediction Center and Environmental Modeling Center, along with NOAA’s Atlantic Oceanographic and Meteorological Laboratory (AOML) and the University of Miami’s University of Miami Cooperative Institute for Marine and Atmospheric Studies (CIMAS).
+
 # Description:
 
 This repository is designed to help users to download and process the 20-year global wave reforecast generated 
@@ -31,4 +33,3 @@ Open Data. There are no restrictions on the use of this data.
 For questions related to wave modeling and the ensemble reforecast available, please contact Ricardo Martins Campos, email ricardo.campos@noaa.gov.
 
 # Usage Examples:
-
