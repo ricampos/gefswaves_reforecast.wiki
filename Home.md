@@ -1,6 +1,6 @@
 # NOAA Wave Ensemble Reforecast
 
-noaa-nws-gefswaves-reforecast-pds
+AWS data storage noaa-nws-gefswaves-reforecast-pds
 
 # Description:
 
